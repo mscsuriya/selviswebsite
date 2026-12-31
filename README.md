@@ -16,13 +16,12 @@ npm install
 npm run dev
 ```
 
-## Deploy to Cloudflare Pages (Free Plan)
-1. In **Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git**, select `mscsuriya/selviswebsite`.
+## Deploy to Cloudflare (Free Plan)
+1. In **Cloudflare Dashboard → Workers & Pages → Create → Connect to Git**, select `mscsuriya/selviswebsite`.
 2. Configure build settings:
-   - **Framework preset:** Vite
-   - **Root directory:** *(leave blank / `/`)*
+   - **Production branch:** `main`
    - **Build command:** `npm run build`
-   - **Build output directory:** `dist`
+   - **Deploy command:** `npx wrangler deploy`
 3. Click **Save and Deploy**.
-4. Under **Custom domains**, add `selviscatering.in` and `www.selviscatering.in` (Cloudflare issues free SSL automatically).
-5. SPA routing fallback is already configured via `public/_redirects`.
+4. Under **Domains & Routes / Custom domains**, add `selviscatering.in` and `www.selviscatering.in` (Cloudflare issues free SSL automatically).
+5. SPA routing fallback is configured in `wrangler.jsonc` (`"not_found_handling": "single-page-application"`).
