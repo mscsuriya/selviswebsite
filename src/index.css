@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+@theme {
+  /* Semantic tokens inspired by Noshly warm editorial palette */
+  --color-surface-primary: #ffffff;
+  --color-surface-cream: #f7f5f2;
+  --color-surface-sand: #e0d8cc;
+  --color-surface-dark: #1f1916;
+
+  --color-accent: #aa3f0c;
+  --color-accent-hover: #841905;
+  --color-accent-soft: #f6e7df;
+
+  --color-ink-primary: #1a1a1a;
+  --color-ink-secondary: #323232;
+  --color-ink-muted: #665f59;
+  --color-ink-inverse: #ffffff;
+
+  --color-line-subtle: #e5dfd6;
+  --color-line-accent: #c86d42;
+
+  --font-display: "Quicksand", system-ui, -apple-system, sans-serif;
+  --font-body: "Open Sans", system-ui, -apple-system, sans-serif;
+
+  --radius-media: 1.25rem;
+  --radius-card: 1.25rem;
+  --radius-pill: 9999px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-ink-secondary);
+    background-color: var(--color-surface-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-surface-primary);
+    color: var(--color-ink-secondary);
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    color: var(--color-ink-primary);
+    font-weight: 700;
+    line-height: 1.28;
+    margin: 0;
+  }
+}
+
+/* Reusable semantic utility classes matching Noshly editorial style */
+.container-site {
+  width: 100%;
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .container-site {
+    padding-inline: 2rem;
+  }
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--color-accent);
+  color: var(--color-ink-inverse);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.85rem 1.9rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--color-accent);
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+  transform: translateY(-1px);
+}
+
+.btn-primary:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.btn-outline-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: transparent;
+  color: var(--color-ink-inverse);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.85rem 1.9rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--color-ink-inverse);
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.btn-outline-light:hover {
+  background-color: var(--color-ink-inverse);
+  color: var(--color-ink-primary);
+  transform: translateY(-1px);
+}
+
+.btn-outline-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: transparent;
+  color: var(--color-accent);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.78rem 1.75rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--color-accent);
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.btn-outline-dark:hover {
+  background-color: var(--color-accent);
+  color: var(--color-ink-inverse);
+}
+
+.media-rounded {
+  border-radius: var(--radius-media);
+  overflow: hidden;
+}
+
+.form-input {
+  width: 100%;
+  background-color: var(--color-surface-cream);
+  border: 1.5px solid var(--color-line-accent);
+  border-radius: 0.75rem;
+  padding: 0.8rem 1rem;
+  font-family: var(--font-body);
+  font-size: 0.975rem;
+  color: var(--color-ink-primary);
+  transition: border-color 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+}
+
+.form-input::placeholder {
+  color: var(--color-ink-muted);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  background-color: var(--color-surface-primary);
+  box-shadow: 0 0 0 3px var(--color-accent-soft);
+}
