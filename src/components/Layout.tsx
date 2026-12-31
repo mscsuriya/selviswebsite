@@ -54,7 +54,7 @@ export default function Layout() {
 
           {/* Desktop nav */}
           <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary navigation">
-            {NAV_ITEMS.map((item) => (
+            {NAV_ITEMS.filter((item) => item.to !== "/contact").map((item) => (
               <NavLink
                 key={item.to}
                 to={item.to}
@@ -70,7 +70,7 @@ export default function Layout() {
               </NavLink>
             ))}
             <Link to="/contact" className="btn-primary !px-6 !py-2.5 !text-[15px]">
-              Get a Quote
+              Contact
             </Link>
           </nav>
 
@@ -106,7 +106,7 @@ export default function Layout() {
               >
                 Home
               </NavLink>
-              {NAV_ITEMS.map((item) => (
+              {NAV_ITEMS.filter((item) => item.to !== "/contact").map((item) => (
                 <NavLink
                   key={item.to}
                   to={item.to}
@@ -123,7 +123,7 @@ export default function Layout() {
               ))}
               <div className="mt-3 flex flex-col gap-2 pt-2 border-t border-[var(--color-line-subtle)]">
                 <Link to="/contact" className="btn-primary w-full !py-3">
-                  Get a Quote
+                  Contact
                 </Link>
                 <a
                   href={COMPANY.whatsappHref}

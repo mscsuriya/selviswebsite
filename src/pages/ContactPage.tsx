@@ -51,7 +51,7 @@ export default function ContactPage() {
               <p className="mb-2 text-[13.5px] font-bold uppercase tracking-[0.08em] text-[var(--color-accent)]">
                 Send an Inquiry
               </p>
-              <h2 className="text-[30px] font-bold md:text-[38px]">Request a Catering Quote</h2>
+              <h2 className="text-[30px] font-bold md:text-[38px]">Contact Our Team</h2>
               <p className="mt-3 text-[15.5px] leading-relaxed text-[var(--color-ink-secondary)]">
                 Fill out the form below and we&apos;ll open a pre-filled WhatsApp message directly
                 to our team for a quick response — or call us anytime at{" "}

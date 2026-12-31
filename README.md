@@ -4,7 +4,7 @@ Warm editorial static website inspired by the **Noshly** layout, populated with 
 
 ## Pages
 - `/` — Home (Hero, stats strip, About split, Why Selvi's Catering, Services split, CTA banner, Featured Clients, Photo Carousel)
-- `/about` — Story (Est. 1990), Vision & Mission, Operational Strength
+- `/about` — Story (Est. 2017), Vision & Mission, Operational Strength
 - `/services` — All 6 catering & facilities verticals
 - `/clients` — All 18 institutional, PSU/transit, and industrial clients
 - `/certifications` — Statutory registrations, GSTIN (`33AAYCS9651A1Z0`), ISO 22000, MSME, NSIC, ESI/PF, FSSAI, IPCA

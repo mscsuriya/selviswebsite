@@ -10,7 +10,7 @@ export default function AboutPage() {
     <>
       <PageBanner
         title="About Us"
-        subtitle="Three decades of dependable institutional, industrial, and corporate catering excellence."
+        subtitle="Dependable institutional, industrial, and corporate catering excellence since 2017."
         image="/images/hero-banquet.jpg"
       />
 
@@ -25,7 +25,7 @@ export default function AboutPage() {
               Serving Institutions &amp; Industries Since {COMPANY.establishedYear}
             </h2>
             <p className="mt-5 text-[16.5px] leading-relaxed text-[var(--color-ink-secondary)]">
-              <strong>{COMPANY.legalName}</strong> brings together decades of institutional food
+              <strong>{COMPANY.legalName}</strong> brings together hands-on institutional food
               service experience, culinary consistency, and operational discipline. Headquartered in
               Karaikudi, Tamil Nadu, we support universities, research centers, PSUs, and industrial
               enterprises across India.

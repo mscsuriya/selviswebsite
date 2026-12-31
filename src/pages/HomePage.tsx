@@ -53,7 +53,7 @@ export default function HomePage() {
           </p>
           <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
             <Link to="/contact" className="btn-primary">
-              Get a Quote
+              Contact
             </Link>
             <Link to="/about" className="btn-outline-light">
               Learn More
@@ -71,7 +71,7 @@ export default function HomePage() {
                 {COMPANY.yearsLabel}
               </p>
               <p className="mt-1 text-[13.5px] font-medium text-[var(--color-ink-muted)]">
-                36+ Years of Service
+                9+ Years of Service
               </p>
             </div>
             <div>
@@ -113,7 +113,8 @@ export default function HomePage() {
               Crafted with Care, Served with Consistency
             </h2>
             <p className="mt-5 text-[16.5px] leading-relaxed text-[var(--color-ink-secondary)]">
-              Since 1990, <strong>{COMPANY.legalName}</strong> has specialized in delivering
+              Since {COMPANY.establishedYear}, <strong>{COMPANY.legalName}</strong> has specialized
+              in delivering
               well-prepared, nutritious, and hygienic meals at competitive prices to institutions,
               research campuses, and industrial facilities across India.
             </p>
