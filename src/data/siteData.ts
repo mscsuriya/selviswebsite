@@ -35,7 +35,7 @@ export const COMPANY = {
     "To consistently meet the evolving expectations and needs of our clients and diners.",
   ],
   aboutHighlights: [
-    "Nearly a decade of dedicated operation supplying well-prepared, nutritious, quality, and healthy meals at competitive prices to institutions and industries.",
+    "A decade of dedicated operation supplying well-prepared, nutritious, quality, and healthy meals at competitive prices to institutions and industries.",
     "Established in 2017 with steady, dependable growth across India.",
     "Operating 20+ active catering sites across educational campuses, PSUs, and industrial facilities.",
     "Partnering with prestigious national institutions and industry leaders over the years.",

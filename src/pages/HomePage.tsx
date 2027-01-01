@@ -71,7 +71,7 @@ export default function HomePage() {
                 {COMPANY.yearsLabel}
               </p>
               <p className="mt-1 text-[13.5px] font-medium text-[var(--color-ink-muted)]">
-                9+ Years of Service
+                10 Years of Service
               </p>
             </div>
             <div>

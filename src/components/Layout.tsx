@@ -253,7 +253,6 @@ export default function Layout() {
             <p>
               © {new Date().getFullYear()} {COMPANY.legalName}. All rights reserved.
             </p>
-            <p>{COMPANY.domain}</p>
           </div>
         </div>
       </footer>
