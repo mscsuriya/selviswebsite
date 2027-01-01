@@ -14,8 +14,8 @@ export const COMPANY = {
   phoneHref: "tel:+919790853377",
   whatsappHref:
     "https://wa.me/919790853377?text=Hello%20Selvi's%20Catering%2C%20I%20would%20like%20to%20inquire%20about%20catering%20services.",
-  email: "selviscatering2017@gmail.com",
-  emailHref: "mailto:selviscatering2017@gmail.com",
+  email: "info@selviscatering.in",
+  emailHref: "mailto:info@selviscatering.in",
   gstin: "33AAYCS9651A1Z0",
   registeredOffice: {
     label: "Registered Office",
@@ -356,7 +356,7 @@ export const LOCATIONS = [
       "Karaikudi, Sivaganga – 630002",
     ],
     phone: "+91 97908 53377",
-    email: "selviscatering2017@gmail.com",
+    email: "info@selviscatering.in",
   },
   {
     badge: "Operations",

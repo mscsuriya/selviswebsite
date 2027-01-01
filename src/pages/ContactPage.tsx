@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from "react";
 import {
+  RiGlobalLine,
   RiMailLine,
   RiMapPinLine,
   RiPhoneLine,
@@ -239,6 +240,23 @@ export default function ContactPage() {
                         className="mt-0.5 block break-all text-[15.5px] font-semibold text-[var(--color-ink-primary)] hover:text-[var(--color-accent)]"
                       >
                         {COMPANY.email}
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3.5">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--color-accent)] text-white">
+                      <RiGlobalLine className="h-5 w-5" />
+                    </span>
+                    <div>
+                      <p className="text-[12.5px] font-bold uppercase tracking-[0.06em] text-[var(--color-ink-muted)]">
+                        Website
+                      </p>
+                      <a
+                        href={`https://${COMPANY.domain}`}
+                        className="mt-0.5 block text-[15.5px] font-semibold text-[var(--color-ink-primary)] hover:text-[var(--color-accent)]"
+                      >
+                        {COMPANY.domain}
                       </a>
                     </div>
                   </div>

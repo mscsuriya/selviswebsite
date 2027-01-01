@@ -15,7 +15,8 @@
   - Registered Office: `30/1, Ayyankaliammankovil Street, O. Siruvayal Road, Kalanivasal, Karaikudi, Sivaganga – 630002`
   - GSTIN/UIN: `33AAYCS9651A1Z0`
   - Phone / WhatsApp: `+91 97908 53377`
-  - Email: `selviscatering2017@gmail.com`
+  - Website: `selviscatering.in`
+  - Email: `info@selviscatering.in` (updated from legacy letterhead `selviscatering2017@gmail.com`)
 - Use **`Contact`** for primary CTA buttons instead of `"Get a Quote"`.
 
 ## Styling
